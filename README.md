@@ -7,7 +7,7 @@ Phần thị giác máy tính nhận ảnh lá, lọc vùng phát hiện theo đ
 
 ## Lưu đồ thuật toán phát hiện và định vị vùng bệnh
 
-![Ví dụ đầu ra mô phỏng](examples/annoted5.png)
+![Ví dụ đầu ra mô phỏng](examples/Annoted5.png)
 <p align="center">
   <i>Hình 1. Lưu đồ thuật toán phát hiện và định vị vùng bệnh trên lá dưa leo sử dụng mạng CNN.</i>
 </p>
