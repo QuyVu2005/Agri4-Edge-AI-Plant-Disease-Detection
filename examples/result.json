@@ -1,0 +1,24 @@
+{
+  "mode": "mock",
+  "size": [
+    800,
+    420
+  ],
+  "predict_ms": null,
+  "detections": [
+    {
+      "label": "demo_spot",
+      "confidence": 0.88,
+      "xyxy": [
+        370,
+        117,
+        495,
+        215
+      ],
+      "center_px": [
+        432,
+        166
+      ]
+    }
+  ]
+}
